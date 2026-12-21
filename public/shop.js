@@ -20,5 +20,3 @@ const countItems = b => Object.values(b.items).reduce((a, n) => a + n, 0);
 const subtotal = b => countItems(b) * GVB.goodiePrice;
 const isComplete = b => countItems(b) > 0 && !!b.style;
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
-
-document.querySelectorAll(".test-note").forEach(n => n.hidden = GVB.readyToSell);
