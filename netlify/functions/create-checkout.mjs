@@ -18,10 +18,10 @@ async function stripe(path, params, key) {
 export default async (req) => {
   if (req.method !== "POST") return reply(405, { error: "Not allowed" });
   const key = process.env.STRIPE_SECRET_KEY;
-  if (!key) return reply(503, { error: "Checkout isn't connected yet. Please call 571-234-7706 to order." });
+  if (!key) return reply(503, { error: "Checkout isn't connected yet. Please message @goodvibesbazaar on WhatsApp to order." });
   const live = !key.includes("_test_");
   if (live && (!GVB.readyToSell || GVB.deliveryFee === null || GVB.tax === "undecided"))
-    return reply(503, { error: "The shop isn't open for orders yet. Please call 571-234-7706." });
+    return reply(503, { error: "The shop isn't open for orders yet. Please message @goodvibesbazaar on WhatsApp." });
 
   let body;
   try { body = await req.json(); } catch { return reply(400, { error: "Something was missing. Please try again." }); }
@@ -83,7 +83,7 @@ export default async (req) => {
     return reply(200, { url: (await stripe("checkout/sessions", p, key)).url });
   } catch (e) {
     console.error("Stripe:", e.message);
-    return reply(502, { error: "Payment couldn't start. You haven't been charged. Please try again or call 571-234-7706." });
+    return reply(502, { error: "Payment couldn't start. You haven't been charged. Please try again or message @goodvibesbazaar on WhatsApp." });
   }
 };
 export const config = { path: "/api/create-checkout" };

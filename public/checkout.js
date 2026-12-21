@@ -32,8 +32,8 @@ $("form").onsubmit = async e => {
       body: JSON.stringify({ bag, details: Object.fromEntries(new FormData(e.target)) }) });
     const out = await r.json().catch(() => ({}));
     if (r.ok && out.url) { location.href = out.url; return; }
-    fail(out.error || "Checkout isn't connected yet. Please call 571-234-7706 to order.");
-  } catch { fail("We couldn't reach checkout. Check your connection and try again, or call 571-234-7706."); }
+    fail(out.error || "Checkout isn't connected yet. Please message @goodvibesbazaar on WhatsApp to order.");
+  } catch { fail("We couldn't reach checkout. Check your connection and try again, or message @goodvibesbazaar on WhatsApp."); }
   btn.disabled = false; text.textContent = "Continue to payment";
 };
 // If the customer presses Back from Stripe, make the button work again.
