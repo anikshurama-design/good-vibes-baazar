@@ -19,8 +19,8 @@ globalThis.GVB = {
   // Price of every goodie, in dollars. Bags are always free.
   goodiePrice: 7,
 
-  // The most of one single item a customer can add.
-  maxOfEach: 20,
+  // The most of one single item a customer can add to one order.
+  maxOfEach: 12,
 
   // GOODIES
   // soldOut: change to true when you run out.

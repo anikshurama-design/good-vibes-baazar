@@ -11,7 +11,7 @@ function stepper(x, where) {
   const q = bag.items[x.id];
   return el("div", { className: "stepper" },
     button(`${where}-less-${x.id}`, "−", "Remove one " + x.name, () => setQty(x.id, q - 1)),
-    el("span", { textContent: where === "card" ? q + " in your bag" : q }),
+    el("span", { textContent: where === "card" ? q + (q >= GVB.maxOfEach ? " in your bag (max)" : " in your bag") : q }),
     button(`${where}-more-${x.id}`, "+", "Add one more " + x.name, () => setQty(x.id, q + 1), { disabled: q >= GVB.maxOfEach }));
 }
 function card(x, on, foot) {
