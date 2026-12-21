@@ -1,4 +1,4 @@
-# Good Vibes Baazar
+# Good Vibes Bazaar
 
 Shop website: goodies are $7 each, the gift bag is free, pay with Stripe.
 

@@ -1,5 +1,5 @@
 // =====================================================================
-//  GOOD VIBES BAAZAR: SHOP SETTINGS
+//  GOOD VIBES BAZAAR: SHOP SETTINGS
 //  This is the only file you need to edit to change what you sell.
 //  The website AND the payment code both read it.
 // =====================================================================
