@@ -49,6 +49,7 @@ globalThis.GVB = {
     { id: "silver-lidded-bowl-set", soldOut: false, name: "Silver-Tone Lidded Bowl Set", about: "Two lidded bowls on a matching silver-tone tray." },
     { id: "gold-figure-diya", soldOut: false, name: "Gold-Tone Figure Diya", about: "A sculpted figure above a petal-shaped lamp bowl." },
     { id: "vel", soldOut: false, name: "Vel", about: "2-inch Vel that can be used in your car or puja room." },
+    { id: "perumal-paadam", soldOut: false, name: "Perumal Paadam", about: "Round Perumal feet, ideal for your car or puja room." },
   ],
 
   // GIFT BAGS (free, one per order). Use soldOut: true for any you don't have.
