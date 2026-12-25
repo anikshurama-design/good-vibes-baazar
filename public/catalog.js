@@ -46,7 +46,7 @@ globalThis.GVB = {
     { id: "multicolor-loop-strand", soldOut: false, name: "Valayal Malai", about: "A garland made of small bangles, ideal for deities." },
     { id: "cow-lotus-round", soldOut: false, name: "Cow & Lotus Round", about: "A round piece with a cow and pink lotus on yellow." },
     { id: "silver-pedestal-diya", soldOut: false, name: "Silver-Tone Pedestal Diya", about: "A pedestal lamp with an embossed figure above the bowl." },
-    { id: "gold-leaf-tray", soldOut: false, name: "Gold-Tone Leaf Tray", about: "A long, leaf-shaped tray with a raised decorative pattern." },
+    { id: "gold-leaf-tray", soldOut: false, name: "Gold-Tone Leaf Incense Holder", about: "A long, leaf-shaped incense holder with a raised decorative pattern." },
     { id: "silver-lidded-bowl-set", soldOut: false, name: "Silver-Tone Lidded Bowl Set", about: "Two lidded bowls on a matching silver-tone tray." },
     { id: "gold-figure-diya", soldOut: false, name: "Gold-Tone Figure Diya", about: "A sculpted figure above a petal-shaped lamp bowl." },
   ],
